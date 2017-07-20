@@ -20,7 +20,9 @@ They work thank to the [Wonderland API](https://github.com/WalkingMachine/wonder
 |`Wonderland_Request`            |`Generate` a `JSON` string from an input **url** on the `API`.
 
 ## Behaviours list:
+
 TODO: Complete table
+
 |Name                              |Purpose                                                                   |
 |----------------------------------|--------------------------------------------------------------------------|
 |`Wonderland_Entity_In_Room`       |    |
