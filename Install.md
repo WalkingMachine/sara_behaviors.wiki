@@ -8,6 +8,8 @@
 
 - Clone the repos
 - `apt install ros-kinetic-rosbridge-suite`
+- `catkin_make`
+- `source ~/.bashrc`
 - `roslaunch flexbe_onboard behavior_onboard.launch`
 - `roslaunch flexbe_widget behavior_ocs.launch`
 - set your parameters as in the screenshot above:
