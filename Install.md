@@ -1,8 +1,8 @@
 ## Git to clone :
 
-- https://github.com/WalkingMachine/sara_behaviors
-- https://github.com/team-vigir/flexbe_behavior_engine
-- https://github.com/FlexBE/generic_flexbe_states
+- https://github.com/WalkingMachine/sara_behaviors : `git clone https://github.com/WalkingMachine/sara_behaviors.git`
+- https://github.com/team-vigir/flexbe_behavior_engine : `git clone https://github.com/team-vigir/flexbe_behavior_engine.git`
+- https://github.com/FlexBE/generic_flexbe_states : `git clone https://github.com/FlexBE/generic_flexbe_states.git`
 
 ## Installation :
 
