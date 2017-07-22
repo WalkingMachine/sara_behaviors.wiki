@@ -10,6 +10,6 @@
 - `apt install ros-kinetic-rosbridge-suite`
 - `roslaunch flexbe_onboard behavior_onboard.launch`
 - `roslaunch flexbe_widget behavior_ocs.launch`
-- set your parameters as in the screenshot above
+- set your parameters as in the screenshot above:
 
 ![Config FlexBe](https://image.ibb.co/c0hMKk/config_Flex_Be.png)
